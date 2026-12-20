@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-20T10:16:05Z",
+  "data_retrieved_at": null,
+  "sources": {
+    "appdetails": "https://store.steampowered.com/api/appdetails?appids={app_id}",
+    "steamspy": "https://steamspy.com/api.php?request=all",
+    "aggregation_tool": "https://github.com/woctezuma/steam-api"
+  },
+  "counts": {
+    "appdetails_files": 74374,
+    "category_labels": 29,
+    "faulty_appid_entries": 14116,
+    "faulty_unique_appids": 14028,
+    "genre_labels": 29,
+    "steamspy_records": 35991,
+    "successful_appid_entries": 68538,
+    "successful_unique_appids": 68538
+  },
+  "validation_issues": {
+    "invalid_appid_entries": 0,
+    "duplicate_successful_appids": 0,
+    "duplicate_faulty_appids": 88,
+    "successful_faulty_overlap": 55,
+    "invalid_appdetails_filename": 0,
+    "invalid_appdetails_json": 0,
+    "invalid_appdetails_record": 14,
+    "appdetails_appid_mismatch": 347,
+    "appdetails_not_in_successful": 5836,
+    "successful_without_appdetails": 0,
+    "invalid_category_entries": 0,
+    "invalid_genre_entries": 0,
+    "unknown_category_references": 35515,
+    "unknown_genre_references": 1502,
+    "invalid_steamspy_record": 0,
+    "steamspy_appid_mismatch": 110
+  },
+  "known_limitations": [
+    "The original download timestamps were not preserved; data_retrieved_at is null and generated_at only records manifest generation.",
+    "Source values and JSON types are preserved, including numeric category IDs and string genre IDs in appdetails records.",
+    "The successful and faulty appID lists are download logs, not mutually exclusive or complete indexes of appdetails files.",
+    "Some source records have non-object values, appID mismatches, or references missing from the label mappings; validation_issues records their counts."
+  ]
+}
